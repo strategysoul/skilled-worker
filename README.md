@@ -7,7 +7,7 @@ Generic prompting gives you text. A skill gives you a repeatable process: the sa
 framework, the same output shape, every time you ask. Ask for a PRD and you get the
 same nine sections, with the questions you skipped marked as skipped, every time.
 
-**Early days — two plugins work today.** `ss-product-management` has nine skills and a
+**Early days — two plugins work today.** `ss-product-management` has ten skills and a
 command; `ss-ai-learning` has five. The other two are published as empty scaffolds so
 the structure is visible; they install cleanly but do nothing yet. Watch or star the
 repo if you want to know when they land.
@@ -16,7 +16,7 @@ repo if you want to know when they land.
 
 | Plugin | What it covers | Status |
 | --- | --- | --- |
-| `ss-product-management` | Research, PRDs, user stories, prototypes, prototype verification, test scenarios, e2e runs, bug reports, exec recommendations | **9 skills, 1 command** |
+| `ss-product-management` | Research, PRDs, user stories, prototypes, prototype verification, test scenarios, e2e runs, bug reports, exec recommendations, prose cleanup | **10 skills, 1 command** |
 | `ss-job-search` | Role targeting, company research, applications, interview prep | Planned — empty |
 | `ss-resume` | Resume review, tailoring to a job description, impact bullets | Planned — empty |
 | `ss-ai-learning` | Study plans, concept explainers, practice projects, tool evaluations, research digests | **5 skills** |
@@ -34,8 +34,9 @@ repo if you want to know when they land.
 | `e2e-testing` | Executes a test pass in a real browser against a running build — local, or a preview/PR deployment for people who do not run it locally — scenario results with screenshot, console and network evidence, flaky calls made honestly, and a bug report per failure |
 | `executive-presentation` | Turns an analysis into a one-page recommendation for senior leadership — R3N: the recommendation first, the reasoning with its numbers and sources, the risk of acting *and* of doing nothing, and startable next steps |
 | `bug-report` | A reproducible bug report with expected vs actual, evidence, and separate severity/priority |
+| `humanizer` | AI-sounding text edited to read like its author, with facts and PRD structure intact. Inspired by [blader/humanizer](https://github.com/blader/humanizer) |
 
-They chain in that order: the PRD is the spine, and the prototype, stories, and test
+All but `humanizer` chain in that order: the PRD is the spine, and the prototype, stories, and test
 pass all read it directly; the test pass is executed by `e2e-testing` once there is a
 build to run it against, and both that and verification feed bug reports.
 `deep-research` sits upstream of all of it — it answers the questions a PRD would
