@@ -120,11 +120,13 @@ little. Act when several cluster, or when a single one costs the reader somethin
 | Background the reader supplied or already accepted | Lead with the answer and drop the recap |
 
 ### Step 5: Protect PM documents
-In a PRD, story, test pass, prototype brief, or bug report, the structure is content. Edit
+In a PRD, story, test pass, prototype brief, bug report, research report, or executive
+recommendation, the structure is content. Edit
 the sentences inside it and leave the frame alone, whatever Step 4 says.
 
-- Copy tags and ratings exactly and keep them on the same item: `[P0]`, `[P1]`, `[P2]`,
-  `[CONSTRAINT]`, `[PROPOSED]`, `[ASSUMED]`, `[NEEDS INPUT: ...]`, severity, priority.
+- Copy every bracketed tag and rating exactly, on the same item, including `[P0]`, `[P1]`, `[P2]`,
+  `[CONSTRAINT]`, `[PROPOSED]`, `[ASSUMED]`, `[NEEDS INPUT: ...]`, `[NEEDS DATA]`,
+  severity, priority, and confidence.
 - Keep step, section, story, and scenario numbers, field names, and values such as
   `status=pending`.
 - Keep headings, section order, numbered steps, field labels, and every table row and
