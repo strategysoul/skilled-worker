@@ -7,8 +7,8 @@ Generic prompting gives you text. A skill gives you a repeatable process: the sa
 framework, the same output shape, every time you ask. Ask for a PRD and you get the
 same nine sections, with the questions you skipped marked as skipped, every time.
 
-**Early days — two plugins work today.** `ss-product-management` and `ss-ai-learning`
-have five skills each. The other two are published as empty scaffolds so the structure
+**Early days — two plugins work today.** `ss-product-management` has
+six skills and `ss-ai-learning` has five. The other two are published as empty scaffolds so the structure
 is visible; they install cleanly but do nothing yet. Watch or star the repo if you want
 to know when they land.
 
@@ -16,7 +16,7 @@ to know when they land.
 
 | Plugin | What it covers | Status |
 | --- | --- | --- |
-| `ss-product-management` | PRDs, user stories, prototypes, test scenarios, bug reports | **5 skills, 1 command** |
+| `ss-product-management` | PRDs, user stories, prototypes, test scenarios, bug reports, prose cleanup | **6 skills, 1 command** |
 | `ss-job-search` | Role targeting, company research, applications, interview prep | Planned — empty |
 | `ss-resume` | Resume review, tailoring to a job description, impact bullets | Planned — empty |
 | `ss-ai-learning` | Study plans, concept explainers, practice projects, tool evaluations, research digests | **5 skills** |
@@ -30,8 +30,9 @@ to know when they land.
 | `prototype-creation` | Takes a PRD (or story) as context and produces a prototype brief plus a single-file clickable HTML prototype or wireframe spec |
 | `testing-scenarios` | Takes a PRD (or story) and produces a prioritized test pass — happy paths, boundaries, failures, permissions, state transitions — with a traceability table |
 | `bug-report` | A reproducible bug report with expected vs actual, evidence, and separate severity/priority |
+| `humanizer` | AI-sounding text edited to read like its author, with facts and PRD structure intact. Inspired by [blader/humanizer](https://github.com/blader/humanizer) |
 
-They chain in that order: the PRD is the spine, and the prototype, stories, and test
+The first five chain in that order: the PRD is the spine, and the prototype, stories, and test
 pass all read it directly; the test pass feeds bug reports.
 
 ### `ss-product-management` commands
